@@ -15,28 +15,19 @@ class ContactType extends AbstractType
         $builder
             ->add('firstName', TextType::class, [
                 'label' => 'Prénom',
-                
-
             ])
             ->add('lastName', TextType::class, [
                 'label' => 'Nom',
-                
-
             ] )
             ->add('Email', TextType::class, [
                 'label' => 'Email',
-                
                 ])
             ->add('subject', TextType::class, [
                 'label' => 'Sujet',
-               
                 ])
             ->add('message', TextType::class, [
                 'label' => 'Message',
-                
-                ])
-                
-        ;
+                ]);
     }
 
     public function configureOptions(OptionsResolver $resolver): void

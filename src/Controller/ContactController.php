@@ -27,15 +27,14 @@ final class ContactController extends AbstractController
             ->to('noreply@webpost.be')
             ->subject($contact->getSubject())
             ->text($contact->getMessage());
-        
-        $mailer->send($email); 
+
+        $mailer->send($email);
 
         return $this->redirectToRoute('app_home');
         }
-        
+
         return $this->render('contact/contact.html.twig', [
             'form' => $form,
         ]);
-        
     }
 }
